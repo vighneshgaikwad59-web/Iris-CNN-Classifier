@@ -30,6 +30,4 @@ python Iris_cnn.py
 
 Install the libraries imported at the top of `Iris_cnn.py` before running.
 
-## 👤 Author
 
-Vighnesh Anand Gaikwad, MSc Bioinformatics student
